@@ -140,16 +140,24 @@ My work goes beyond writing code. I focus on software architecture, system desig
 ## 📊 GitHub Analytics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdurazzoq9050&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurazzoq9050&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <a href="https://github.com/abdurazzoq9050">
+    <img src="https://github-readme-stats.shion.dev/api?username=abdurazzoq9050&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/abdurazzoq9050">
+    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=abdurazzoq9050&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abdurazzoq9050&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/abdurazzoq9050">
+    <img src="https://streak-stats.demolab.com?user=abdurazzoq9050&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdurazzoq9050&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph" />
+  <a href="https://github.com/abdurazzoq9050">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdurazzoq9050&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph" />
+  </a>
 </p>
 
 ---
